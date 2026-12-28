@@ -186,6 +186,7 @@ Checkout: [chainstack.com](https://chainstack.com/)
 2. Pocket Network - [https://mainnet.portal.pokt.network](https://mainnet.portal.pokt.network)
 3. Figment Datahub - [https://datahub.figment.io/](https://datahub.figment.io/)
 4. Quicknode - [https://www.quicknode.com/](https://www.quicknode.com/)
+5. FluxRPC - [https://fluxrpc.com/](https://fluxrpc.com/)
 
 **Public Endpoints:**
 
